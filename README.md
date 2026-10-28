@@ -20,7 +20,7 @@ upload to your own Roblox account.
 - **Every approximation is reported** — nothing is silently dropped.
 
 figrbx is an independent project. It is not affiliated with, endorsed by, or
-sponsored by Framewisp, Figma, or Roblox. All product names are used only to
+sponsored by Figma or Roblox. All product names are used only to
 describe what this software interoperates with.
 
 ![The figrbx plugin panel, showing a completed export with three reported approximations](docs/plugin-panel.png)
